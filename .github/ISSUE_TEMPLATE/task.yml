@@ -1,0 +1,26 @@
+name: Task
+description: Technical task (refactor, tests, docs, tooling, setup)
+title: "[Task]: "
+labels: ["chore"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Task type
+      options:
+        - Refactor
+        - Tests
+        - Docs
+        - CI / Build
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope / checklist
+      placeholder: Brief steps or acceptance criteria...
+    validations:
+      required: true
+
